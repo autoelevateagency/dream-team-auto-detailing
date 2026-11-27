@@ -12,8 +12,9 @@ export type Dictionary = {
   };
   nav: {
     menu: string;
+    close: string;
+    book: string;
     home: string;
-    services: string;
     packages: string;
     work: string;
     contact: string;
@@ -27,19 +28,22 @@ export type Dictionary = {
     ctaExplore: string;
     imageLabel: string;
   };
-  services: {
+  testimonials: {
     heading: string;
+    headingAccent: string;
+    lead: string;
+    prevAria: string;
+    nextAria: string;
+    dotsAria: string;
+    dotAria: string;
+    ratingAria: string;
     items: Array<{
       id: string;
-      title: string;
-      description: string;
-      imageLabel: string;
+      quote: string;
+      name: string;
+      detail: string;
+      rating: number;
     }>;
-  };
-  statement: {
-    heading: string;
-    lead: string;
-    imageLabel: string;
   };
   pricing: {
     heading: string;

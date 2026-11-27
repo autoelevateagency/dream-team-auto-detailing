@@ -11,7 +11,6 @@ export const SITE = {
 
 export const NAV_IDS = {
   home: "home",
-  services: "services",
   packages: "packages",
   work: "work",
   contact: "contact",

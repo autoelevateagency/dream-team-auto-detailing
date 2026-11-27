@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/Button/Button";
 import { ImagePlaceholder } from "@/components/ui/ImagePlaceholder/ImagePlaceholder";
 import { Wrap } from "@/components/ui/Wrap/Wrap";
 import { useLanguage } from "@/context/LanguageContext";
+import { IMAGES } from "@/data/images";
 import { NAV_IDS, SITE } from "@/lib/constants";
 
 import "./booking.css";
@@ -16,7 +17,8 @@ export const Booking = (): ReactElement => {
 
   return (
     <section className="book dark" id={NAV_IDS.contact}>
-      <ImagePlaceholder label={booking.imageLabel} />
+      <ImagePlaceholder label={booking.imageLabel} src={IMAGES.booking} />
+
       <Wrap>
         <h2>{booking.heading}</h2>
         <p>{booking.lead}</p>

@@ -1,0 +1,232 @@
+.testimonials {
+  background: var(--crimson);
+  color: #fff;
+  padding: clamp(72px, 10vw, 140px) 0;
+  overflow: hidden;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(40px, 6vw, 88px);
+  align-items: end;
+  width: 100%;
+}
+
+.testimonials-intro h2 {
+  font-size: clamp(40px, 6.4vw, 96px);
+  max-width: 9ch;
+}
+
+.testimonials-intro h2 em {
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.42);
+  display: block;
+}
+
+.testimonials-intro p {
+  max-width: 28ch;
+  margin: 24px 0 0;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.testimonials-stage {
+  border-top: 2px solid rgba(255, 255, 255, 0.28);
+  padding-top: 28px;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+.testimonials-quote {
+  margin: 0;
+}
+
+.testimonials-quote p {
+  margin: 0;
+  font-family: "Arial Black", "Helvetica Neue", Impact, sans-serif;
+  font-size: clamp(24px, 3.4vw, 44px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  max-width: 18ch;
+  animation: testimonialIn 0.55s ease both;
+}
+
+.testimonials-quote footer {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  animation: testimonialIn 0.55s ease 0.08s both;
+}
+
+.testimonials-quote cite {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.testimonials-quote footer > span {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.testimonials-rating {
+  display: flex;
+  gap: 4px;
+  margin-top: 12px;
+  line-height: 1;
+}
+
+.testimonials-rating span {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.28);
+  letter-spacing: 0;
+}
+
+.testimonials-rating span.is-filled {
+  color: #fff;
+}
+
+.testimonials-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.testimonials-nav {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+
+.testimonials-nav:hover {
+  background: #fff;
+  color: var(--crimson);
+}
+
+.testimonials-dots {
+  display: flex;
+  gap: 10px;
+  margin-inline: 8px;
+}
+
+.testimonials-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.testimonials-dots button.is-active {
+  background: #fff;
+  transform: scale(1.15);
+}
+
+@keyframes testimonialIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonials {
+    min-height: 0;
+    padding: 72px 0;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .testimonials-intro h2 {
+    max-width: none;
+    font-size: clamp(36px, 11vw, 56px);
+  }
+
+  .testimonials-intro p {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+
+  .testimonials-stage {
+    min-height: 0;
+    gap: 28px;
+  }
+
+  .testimonials-quote p {
+    max-width: none;
+    font-size: clamp(22px, 7vw, 30px);
+  }
+
+  .testimonials-nav {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (min-width: 641px) {
+  .testimonials {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100vh;
+    min-height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    box-sizing: border-box;
+    padding: clamp(72px, 8vh, 120px) 0;
+  }
+
+  .testimonials-intro h2 {
+    font-size: clamp(42px, 5.4vw, 88px);
+    line-height: 0.92;
+  }
+
+  .testimonials-intro p {
+    margin-top: clamp(16px, 2.5vh, 24px);
+    font-size: clamp(16px, 1.3vw, 18px);
+  }
+
+  .testimonials-stage {
+    min-height: clamp(240px, 38vh, 340px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonials-quote p,
+  .testimonials-quote footer {
+    animation: none;
+  }
+}

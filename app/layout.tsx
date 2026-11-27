@@ -11,6 +11,9 @@ const dictionary = getDictionary("EN");
 export const metadata: Metadata = {
   title: dictionary.meta.title,
   description: dictionary.meta.description,
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+  },
   openGraph: {
     title: dictionary.meta.ogTitle,
     description: dictionary.meta.ogDescription,

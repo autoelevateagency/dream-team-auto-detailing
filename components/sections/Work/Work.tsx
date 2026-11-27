@@ -5,6 +5,7 @@ import type { ReactElement } from "react";
 import { GalleryItem } from "@/components/sections/Work/GalleryItem";
 import { Wrap } from "@/components/ui/Wrap/Wrap";
 import { useLanguage } from "@/context/LanguageContext";
+import { IMAGES } from "@/data/images";
 import { NAV_IDS } from "@/lib/constants";
 
 import "./work.css";
@@ -26,6 +27,7 @@ export const Work = (): ReactElement => {
               key={item.id}
               className={GALLERY_SLOTS[index]}
               label={item.label}
+              src={IMAGES.gallery[index]}
             />
           ))}
         </div>

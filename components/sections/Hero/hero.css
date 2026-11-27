@@ -77,3 +77,26 @@
 .hero .cta {
   animation-delay: 0.3s;
 }
+
+@media (min-width: 641px) {
+  .hero {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100vh;
+    min-height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    box-sizing: border-box;
+    padding: 88px 0 clamp(40px, 5vh, 64px);
+  }
+
+  .hero h1 {
+    font-size: clamp(56px, 8.5vw, 132px);
+    line-height: 0.9;
+  }
+
+  .hero p {
+    margin: clamp(16px, 2.5vh, 28px) 0 clamp(20px, 3vh, 32px);
+    font-size: clamp(16px, 1.3vw, 19px);
+  }
+}

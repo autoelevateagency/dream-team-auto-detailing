@@ -2,8 +2,13 @@
   position: relative;
   background: var(--graphite);
   color: #fff;
-  padding: clamp(80px, 12vw, 160px) 0;
+  padding: clamp(56px, 10vw, 80px) 0;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 70vh;
+  min-height: 70svh;
 }
 
 .book .ph {
@@ -14,6 +19,7 @@
 
 .book .wrap {
   position: relative;
+  width: 100%;
 }
 
 .book h2 {
@@ -41,4 +47,31 @@
   border-bottom: 2px solid var(--crimson);
   padding-bottom: 3px;
   overflow-wrap: anywhere;
+}
+
+@media (min-width: 641px) {
+  .book {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100vh;
+    min-height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    box-sizing: border-box;
+    padding: clamp(72px, 8vh, 120px) 0;
+  }
+
+  .book h2 {
+    font-size: clamp(40px, 5.5vw, 84px);
+    line-height: 0.92;
+  }
+
+  .book p {
+    margin: clamp(16px, 2.5vh, 24px) 0 clamp(20px, 3vh, 32px);
+    font-size: clamp(16px, 1.3vw, 19px);
+  }
+
+  .contact {
+    margin-top: clamp(24px, 3.5vh, 36px);
+  }
 }

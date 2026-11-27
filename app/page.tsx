@@ -5,8 +5,7 @@ import { Header } from "@/components/layout/Header/Header";
 import { Booking } from "@/components/sections/Booking/Booking";
 import { Hero } from "@/components/sections/Hero/Hero";
 import { Pricing } from "@/components/sections/Pricing/Pricing";
-import { Services } from "@/components/sections/Services/Services";
-import { Statement } from "@/components/sections/Statement/Statement";
+import { Testimonials } from "@/components/sections/Testimonials/Testimonials";
 import { Work } from "@/components/sections/Work/Work";
 
 export default function HomePage(): ReactElement {
@@ -15,10 +14,9 @@ export default function HomePage(): ReactElement {
       <Header />
       <main>
         <Hero />
-        <Services />
-        <Statement />
         <Pricing />
         <Work />
+        <Testimonials />
         <Booking />
       </main>
       <Footer />
