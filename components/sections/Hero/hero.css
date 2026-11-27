@@ -1,0 +1,79 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  background: var(--black);
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding: 120px 0 64px;
+}
+
+.hero .ph {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+}
+
+.hero .ph::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(17, 18, 20, 0.85), rgba(17, 18, 20, 0) 60%);
+}
+
+.hero .wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: clamp(52px, 12vw, 180px);
+  max-width: 11ch;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--crimson);
+  display: block;
+}
+
+.hero p {
+  max-width: 34ch;
+  font-size: 19px;
+  color: var(--concrete);
+  margin: 28px 0 32px;
+}
+
+.cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero h1,
+.hero p,
+.hero .cta {
+  animation: up 0.9s both;
+}
+
+.hero p {
+  animation-delay: 0.15s;
+}
+
+.hero .cta {
+  animation-delay: 0.3s;
+}

@@ -1,0 +1,35 @@
+.btn {
+  display: inline-block;
+  padding: 16px 28px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid var(--crimson);
+  transition:
+    background 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+
+.btn.solid {
+  background: var(--crimson);
+  color: #fff;
+}
+
+.btn.solid:hover {
+  background: #fff;
+  color: var(--crimson);
+  border-color: #fff;
+}
+
+.btn.line {
+  border-color: currentColor;
+}
+
+.btn.line:hover {
+  background: #fff;
+  color: var(--black);
+  border-color: #fff;
+}
